@@ -1,0 +1,177 @@
+
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090b14">
+  <title>STORYCRAFT AI — Turn Stories Into Videos</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #090b14;
+      color: #fff;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 22px 7%;
+      border-bottom: 1px solid #25283a;
+    }
+    .logo { font-size: 21px; font-weight: 900; }
+    .logo span { color: #9c7cff; }
+    nav a {
+      color: #bbb;
+      text-decoration: none;
+      margin-left: 22px;
+      font-size: 14px;
+    }
+    .hero {
+      max-width: 950px;
+      margin: auto;
+      padding: 85px 22px 55px;
+      text-align: center;
+    }
+    .tag {
+      display: inline-block;
+      padding: 9px 15px;
+      border: 1px solid #59449c;
+      border-radius: 30px;
+      color: #c4b4ff;
+      font-size: 13px;
+    }
+    h1 {
+      font-size: clamp(42px, 8vw, 75px);
+      line-height: 1.05;
+      margin: 25px 0;
+      letter-spacing: -3px;
+    }
+    h1 span { color: #a68aff; }
+    .hero p {
+      color: #a9adbd;
+      font-size: 18px;
+      line-height: 1.7;
+      max-width: 650px;
+      margin: auto;
+    }
+    .button {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 16px 27px;
+      border-radius: 12px;
+      background: #8965ed;
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .section {
+      max-width: 850px;
+      margin: 35px auto;
+      padding: 35px 22px;
+    }
+    .panel {
+      background: #121625;
+      border: 1px solid #292e43;
+      border-radius: 18px;
+      padding: 25px;
+    }
+    h2 { font-size: 27px; }
+    label { display: block; margin: 20px 0 10px; }
+    textarea {
+      width: 100%;
+      min-height: 150px;
+      padding: 15px;
+      border-radius: 10px;
+      border: 1px solid #393e55;
+      background: #090d19;
+      color: white;
+      font: inherit;
+      resize: vertical;
+    }
+    .note { color: #9da4b7; font-size: 13px; }
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(210px,1fr));
+      gap: 15px;
+      margin-top: 25px;
+    }
+    .feature {
+      padding: 20px;
+      background: #151a2a;
+      border: 1px solid #292e43;
+      border-radius: 13px;
+    }
+    .feature p { color: #a9adbd; line-height: 1.5; }
+    footer {
+      text-align: center;
+      padding: 35px;
+      color: #777e91;
+      border-top: 1px solid #25283a;
+    }
+    @media(max-width:600px) {
+      nav a { margin-left: 10px; font-size: 12px; }
+      header { padding: 18px 5%; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">STORYCRAFT <span>AI</span></div>
+    <nav>
+      <a href="#features">Funzioni</a>
+      <a href="#demo">Demo</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="tag">YOUR STORY. YOUR VIDEO.</div>
+      <h1>Turn your stories<br>into <span>viral videos.</span></h1>
+      <p>
+        Transform your stories into engaging vertical videos
+        with AI narration, synchronized subtitles and gameplay
+        backgrounds.
+      </p>
+      <a class="button" href="#demo">Discover the platform</a>
+    </section>
+
+    <section class="section" id="features">
+      <h2>Everything in one platform.</h2>
+      <div class="features">
+        <div class="feature">
+          <h3>🎙️ AI Voice</h3>
+          <p>Natural voice narration for your stories.</p>
+        </div>
+        <div class="feature">
+          <h3>🎮 Gameplay</h3>
+          <p>Vertical videos with original gameplay backgrounds.</p>
+        </div>
+        <div class="feature">
+          <h3>💬 Subtitles</h3>
+          <p>Captions synchronized with the narration.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="demo">
+      <div class="panel">
+        <h2>Prepare your story</h2>
+        <p class="note">This is an early preview of STORYCRAFT AI.</p>
+        <label for="story">Paste your story here</label>
+        <textarea id="story" placeholder="Paste your story here..."></textarea>
+        <p class="note">
+          Video generation is not active yet. This preview does not
+          upload or process your story.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 STORYCRAFT AI — All rights reserved.
+  </footer>
+</body>
+</html>
